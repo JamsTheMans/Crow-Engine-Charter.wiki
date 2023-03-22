@@ -2,7 +2,7 @@ Tutorial:
 
 1. Install PyCharm: https://www.jetbrains.com/pycharm/
 
-2. Download the code.
+2.  Copy the python script (ignore the idea folder).
 
 3. Open PyCharm and Open the code from it.
 
